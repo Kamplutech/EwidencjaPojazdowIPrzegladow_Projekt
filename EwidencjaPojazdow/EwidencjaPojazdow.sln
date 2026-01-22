@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EwidencjaPojazdow", "EwidencjaPojazdow\EwidencjaPojazdow.csproj", "{57D9688B-8446-40F0-99A1-271D413BA3B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57D9688B-8446-40F0-99A1-271D413BA3B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57D9688B-8446-40F0-99A1-271D413BA3B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57D9688B-8446-40F0-99A1-271D413BA3B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57D9688B-8446-40F0-99A1-271D413BA3B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B61F2A76-10CE-4B1A-96E2-5097F0BD9CD4}
+	EndGlobalSection
+EndGlobal
